@@ -1,17 +1,45 @@
-import React from 'react';
+import React, { useState } from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import "./style.css";
+import Headercom from './header';
+import Items from './listedItems';
+import contextCom from './context4list';
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+const App = ()=>{
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+  let [taskArr,setTaskArr] = useState(
+    [
+  //     {
+  //   id:1,
+  //   title:"task 1",
+  //   done:false
+  // },
+  // {
+  //   id:2,
+  //   title:"task 2",
+  //   done:true
+  // },
+  // {
+  //   id:3,
+  //   title:"task 3",
+  //   done:false
+  // }
+
+])
+
+  return(
+    <contextCom.Provider value={{
+      taskArr,setTaskArr
+    }}>
+     <div className='main'>
+       <Headercom/>
+       <hr/>
+       <Items/>
+     </div>
+     </contextCom.Provider>
+  )
+}
+
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>)
+

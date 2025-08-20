@@ -1,0 +1,91 @@
+
+.main{
+    background-color: black;
+    color: white;
+    height: 100vh;
+    width: 100%;
+    border: 1px solid black;
+}
+.form-part form{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.form-part form > input{
+    color: black;
+    padding: 16px;
+    border: 2px double black;
+    box-shadow: 6px 8px 26px rgb(148, 142, 148);
+    border-radius: 20px;
+    background-color: white;
+}
+.form-part form > input::placeholder{
+    color: black;
+}
+.form-part form > button{
+ border-radius: 20px;
+ background: linear-gradient(to right,white,aqua);
+ border: none;   
+ cursor: pointer;
+}
+hr{
+    border-color: black;
+}
+
+ul{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+ul >  li{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid yellow;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+    border-radius: 12px;
+}
+ul > li >p{
+    text-shadow: 5px 5px 20px rgb(0, 0, 0);
+}
+ul > li > span{
+    display: flex;
+    gap: 10px;
+}
+ul > li > span > svg{
+    cursor: pointer;
+}
+h2{
+    font-size: 30px;
+    color: aqua;
+    text-align: center;
+}
+.loading{
+    width: 100%;
+}
+.spinner{
+    width: 60px;
+    height: 60px;
+    border: 1px solid white;
+    border-top: none;
+    border-right: none;
+    border-radius: 50%;
+    margin: 0 auto;
+    animation: loadingAnime  linear infinite 1s;
+}
+
+
+@keyframes loadingAnime{
+    from{
+            transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+    
+}
