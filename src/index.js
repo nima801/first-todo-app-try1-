@@ -9,6 +9,7 @@ const App = ()=>{
 
   let [taskArr,setTaskArr] = useState(
     [
+      
   //     {
   //   id:1,
   //   title:"task 1",
@@ -28,6 +29,7 @@ const App = ()=>{
 ])
 
   return(
+    
     <contextCom.Provider value={{
       taskArr,setTaskArr
     }}>
