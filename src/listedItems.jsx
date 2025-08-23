@@ -10,7 +10,7 @@ let Items = ()=>{
      let changeDone = (id) => {
       context.setTaskArr(
       context.taskArr.map(t =>
-        t.id === id ? { ...t, done: !t.done} : t   // یا !t.done اگه بخوای سوییچ باشه
+        t.id === id ? { ...t, done: !t.done} : t   
       )
     );
   };
