@@ -14,6 +14,10 @@ let Items = ()=>{
       )
     );
   };
+  let deleteItem = (id)=>{
+    let newTask = context.taskArr.filter(t=> t.id !== id)
+    context.setTaskArr(newTask)
+  }
     if(context.taskArr.length){
         return(
         <>
@@ -34,7 +38,7 @@ let Items = ()=>{
                             )
                           }
                            
-                           <DynamicIcon name="trash" color="yellow" size={24} />
+                           <DynamicIcon onClick={()=>deleteItem(t.id)} name="trash" color="yellow" size={24} />
                           </span>
                         </li>
                     )

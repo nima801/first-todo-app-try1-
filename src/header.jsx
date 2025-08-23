@@ -15,13 +15,15 @@ let Headercom = ()=>{
     let handleUseItem = (e)=>{
         e.preventDefault();
         if(enteredTask.length){
-            let newId = context.taskArr.length - 1;
+            let newId = context.taskArr.length;
             context.setTaskArr([...context.taskArr,{
             id: newId,
             title: `${enteredTask}`,
             done: false
         }])
         }
+        
+        
     }
 
  return(
